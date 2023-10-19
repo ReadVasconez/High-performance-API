@@ -179,7 +179,7 @@ def test_order_calculate_simple_tax_based_on_product_type_tax_class_CORE_2004(
     assert data["order"]["shippingAddress"] is not None
     product_variant_price = float(product_variant_price)
 
-    # Step 2 - Add product on sale to draft order and check prices
+    # Step 2 - Add product to draft order and check prices
     lines = [{"variantId": product_variant_id, "quantity": 1}]
     order_data = order_lines_create(
         e2e_staff_api_client,
